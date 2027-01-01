@@ -17,6 +17,9 @@ global data_files = `"$location/data_files/"'
 * Enter the location of the data files
 global support_files = `"$location/support_files/"'
 
+* Enter the location of the tables
+global tables = `"$location/tables"'
+
 * Change directory
 cd "$location"
 

@@ -51,6 +51,6 @@ save "$data_files/MINC4.dta", replace
 Download codebooks
 ***************/
 
-copy "https://dataverse.lib.umanitoba.ca/api/access/datafile/970" "$support_files/minc1-Baseline-Codebook-1.pdf"
+copy "https://dataverse.lib.umanitoba.ca/api/access/datafile/970" "$support_files/minc1-Baseline-Codebook-1.pdf", replace
 
-copy "https://dataverse.lib.umanitoba.ca/api/access/datafile/1017" "$support_files/minc4-Longitudinal-Labour File-Codebook.pdf"
+copy "https://dataverse.lib.umanitoba.ca/api/access/datafile/1017" "$support_files/minc4-Longitudinal-Labour File-Codebook.pdf", replace
