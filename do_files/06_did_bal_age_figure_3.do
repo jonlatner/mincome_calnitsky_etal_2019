@@ -192,9 +192,9 @@ preserve
 	by agecat reason : replace did = . if _n == 1 
 	by agecat reason : replace se_did = . if _n == 1 
 	
-	label define agecat 1 "<=25"
-	label define agecat 2 "26-49", add
-	label define agecat 3 ">=50", add
+	label define agecat 1 "<=25", modify
+	label define agecat 2 "26-49", modify
+	label define agecat 3 ">=50", modify
 	label values agecat agecat
 
 	merge m:1 survey reason using "`temp1'", nogen
