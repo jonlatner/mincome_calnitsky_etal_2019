@@ -358,8 +358,12 @@ label define uemr_disagg 16 "Other/unknown", add
 label values uemr_disagg uemr_disagg
 
 label define uemr_cat 0 "Employed"
-label define uemr_cat 1 "Family", add
-label define uemr_cat 2 "Job/work conditions", add
+* Error note: The labels for 1 and 2 were swapped in the original paper
+* uemr_cat == 1 is job/work conditions (uemr_job), uemr_cat == 2 is family (uemr_fam)
+*label define uemr_cat 1 "Family", add /* this original code is an error */
+*label define uemr_cat 2 "Job/work conditions", add /* this original code is an error */
+label define uemr_cat 1 "Job/work conditions", add
+label define uemr_cat 2 "Family", add
 label define uemr_cat 3 "Laid off", add
 label define uemr_cat 4 "Unpaid Vacation", add
 label define uemr_cat 5 "Education", add

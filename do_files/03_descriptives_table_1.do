@@ -84,6 +84,8 @@ estadd scalar obs_fam = r(N)
 CREATE TABLE
 ***************/
 
+* Error note: The labels for uemr_cat_2 and uemr_cat_3 were swapped in the original paper (see 02_clean.do)
+
 #delimit ;
 	esttab control treatment both using "$tables/descriptives_bal.csv", 
 	replace
@@ -97,8 +99,10 @@ CREATE TABLE
 	fam_type_2 "Single-headed household"  
 	fam_type_3 "Dual-headed household" 
 	uemr_cat_1 "Employed" 
-	uemr_cat_2 "Family" 
-	uemr_cat_3 "Job/work conditions" 
+	/* uemr_cat_2 "Family" this original code is an error */
+	/* uemr_cat_3 "Job/work conditions" this original code is an error */
+	uemr_cat_2 "Job/work conditions" 
+	uemr_cat_3 "Family" 
 	uemr_cat_4 "Laid off" 
 	uemr_cat_5 "Unpaid vacation" 
 	uemr_cat_6 "Education" 
@@ -189,8 +193,10 @@ preserve
 	merge 1:1 treatment survey reason using "`temp_se'", nogen
 	
 	label define reason 1 "Any reason", modify
-	label define reason 2 "Family", add
-	label define reason 3 "Job/work conditions", add
+	*label define reason 2 "Family", add
+	*label define reason 3 "Job/work conditions", add
+	label define reason 2 "Job/work conditions", add
+	label define reason 3 "Family", add
 	label define reason 4 "Laid off", add
 	label define reason 5 "Unpaid vacation", add
 	label define reason 6 "Education", add
