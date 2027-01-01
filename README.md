@@ -24,7 +24,7 @@ As one can see from how uemr_cat is created (lines 298/299), it should be:
 label define uemr_cat 1 "Job/work conditions", add  
 label define uemr_cat 2 "Family", add
 
-The result is that the labels "Family" and "Job/work conditions" are swapped in Table 1 and Figures 1 to 4 of the original paper, and in the text that describes them. The estimates do not change, only the two labels. For example, the 11.3 percentage point effect for women (Figure 2) is for family reasons, not job/work conditions. The do files are corrected. The files balanced.dta and unbalanced.dta in data_files, and the files in graphs and tables, were made before this correction and still have the swapped labels.
+The result is that the labels "Family" and "Job/work conditions" are swapped in Table 1 and Figures 1 to 4 of the original paper, and in the text that describes them. The estimates do not change, only the two labels. For example, the 11.3 percentage point effect for women (Figure 2) is for family reasons, not job/work conditions. The do files, the files balanced.dta and unbalanced.dta in data_files, and the files in tables are corrected. The files in graphs were made before this correction and still have the swapped labels.
 
 2) On page 13 of the paper, the effects for "any reason" by payment level (5.4, 8.1, and 9.6 percentage points) are from before one family was dropped from the sample (famnum == 15459). The correct numbers are 5.6, 8.2, and 9.7. The code and Figure 4 are not affected.
 
